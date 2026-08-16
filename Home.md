@@ -11,3 +11,7 @@ The package imports only `package:flutter/widgets.dart` — no Material or Cuper
 - **[Context Extension](Context-Extension)** — Accessing translations via `context.i18n`
 - **[Locale Detection](Locale-Detection)** — Automatic language selection and fallbacks
 - **[Developer Mode](Developer-Mode)** — Debugging translations in development
+
+## Migration
+
+- **[From layrz_models](Migration-From-layrz_models)** — How to upgrade from the bundled i18n engine in layrz_models
